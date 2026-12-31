@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#183c32"><title>À discrétion</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head>
+<body><main>
+<header><h1><i>✳</i> À discrétion</h1><button id="options">Sauvegarde</button></header>
+<div id="totals"></div>
+<div id="notice" role="status"></div>
+<div id="game"></div>
+<footer><span id="status"></span><span>À discrétion &nbsp; ✳ &nbsp; Édition 01</span></footer>
+</main>
+<dialog id="settings"><form method="dialog"><button>Fermer</button></form><h2>Sauvegarde</h2>
+<p>Partie enregistrée dans ce navigateur. Gardez une copie avant d’effacer les données du site.</p>
+<button id="export">Exporter</button> <button id="import">Importer</button><input type="file" id="file" accept=".json" hidden>
+<button id="restore">Restaurer la copie de secours</button>
+<p id="info" role="status"></p><div id="archive"></div>
+<button id="reset">Nouvelle partie</button><h2>Archives de Miette</h2><div id="history"></div></dialog>
+<script type="module" src="app.js"></script></body></html>
